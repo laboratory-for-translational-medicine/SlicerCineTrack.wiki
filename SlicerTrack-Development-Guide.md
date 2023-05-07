@@ -12,6 +12,9 @@
 
 ## Programming Hints
 
+* Enable developer mode in 3D Slicer
+  * This will provide the "Module Reload" feature that will allow you to view the effects of your changes easily
+  * `Edit > Application Settings > Developer > Enable developer mode`
 * Use `print()` to print node information
 ```
 myNode = slicer.mrmlScene.AddNewNodeByClass('vtkMRMLLabelMapVolumeNode', "MyNode")
