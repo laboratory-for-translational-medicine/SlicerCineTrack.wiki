@@ -10,6 +10,12 @@
 * `MRML Scene`: Set of nodes that represent all the medical data loaded onto 3D Slicer and related information that is currently being worked with
   * The "scene" is manipulated through various modules/extensions
 
+## Development Process
+
+* Always squash and merge your PRs so that we have a clean git tree
+* Add your PR description as the "optional extended description" when you squash merge
+* Please name your branches with the format `name/fix` so that the branches are easier to identify
+
 ## Programming Hints
 
 * Enable developer mode in 3D Slicer
