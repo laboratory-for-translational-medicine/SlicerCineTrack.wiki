@@ -15,6 +15,8 @@
 * Always squash and merge your PRs so that we have a clean git tree
 * Add your PR description as the "optional extended description" when you squash merge
 * Please name your branches with the format `name/fix` so that the branches are easier to identify
+* We try not to exceed 100 characters of text per line of code
+  * If exceeded we should try to indent and/or shorten our statement/comment
 
 ## Programming Hints
 
