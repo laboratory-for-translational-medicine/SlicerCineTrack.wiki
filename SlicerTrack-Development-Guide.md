@@ -64,6 +64,7 @@ vtkMRMLLabelMapVolumeNode (0x52c1030)
 ## Parameter Node and Architecture Overview
 
 * https://slicer.readthedocs.io/en/latest/developer_guide/parameter_nodes/overview.html
+* On reload the parameter node is removed, saved, set to None, and then restored
 * We try to keep code that updates the GUI widgets within `updateGUIFromParameterNode()`
 * We try to keep state variables within the custom parameter node so that we can observe and respond to their changes
 * When considering if some functionality should go under the Logic class consider that the Logic class is used for when other users would like to import the functionality of your extension without it's accompanying GUI, and if the functionality in question is relevant for users who require the extension's capabilities
