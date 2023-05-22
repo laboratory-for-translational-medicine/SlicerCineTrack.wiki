@@ -61,7 +61,7 @@ vtkMRMLLabelMapVolumeNode (0x52c1030)
   * ex. `myObject = slicer.vtkMRMLNode`
 
 
-## Parameter Node Overview
+## Parameter Node and Architecture Overview
 
 * https://slicer.readthedocs.io/en/latest/developer_guide/parameter_nodes/overview.html
 * We try to keep code that updates the GUI widgets within `updateGUIFromParameterNode()`
