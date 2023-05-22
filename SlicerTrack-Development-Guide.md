@@ -56,10 +56,6 @@ vtkMRMLLabelMapVolumeNode (0x52c1030)
   * `QObject -> QCoreApplication -> QGUIApplication -> QApplication -> qSlicerCoreApplication -> qSlicerApplication`
   * Documentation for the first 4 classes starting with `Q` will be found on the QT website while the last 2 classes starting with `q` can be found on the [Slicer classes index](https://apidocs.slicer.org/main/classes.html)
   * Some classes such as the [CTK widgets](https://commontk.org/index.php/Documentation/ImageGallery) have missing documentation pages that can be found using [Wayback Machine](https://archive.org/web/)
-* Create any slicer/ctk/vtk class in Python with this technique:
-  * `myObject = slicer.<class name> ` 
-  * ex. `myObject = slicer.vtkMRMLNode`
-
 
 ## Parameter Node and Architecture Overview
 
