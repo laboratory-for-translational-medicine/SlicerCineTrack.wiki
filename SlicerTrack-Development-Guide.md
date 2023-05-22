@@ -64,16 +64,29 @@ vtkMRMLLabelMapVolumeNode (0x52c1030)
 ## Parameter Node Overview
 
 * https://slicer.readthedocs.io/en/latest/developer_guide/parameter_nodes/overview.html
+* We try to keep code that updates the GUI widgets within `updateGUIFromParameterNode()`
+* We try to keep state variables within the custom parameter node so that we can observe and respond to their changes
+* When considering if some functionality should go under the Logic class consider that the Logic class is used for when other users would like to import the functionality of your extension without it's accompanying GUI, and if the functionality in question is relevant for users who require the extension's capabilities
+* If the parameter node points to some data, that data should exist, otherwise the parameter should be empty/blank/null
+* Component interaction map:
 
-## Observer MVC Architecture
+![](https://i.imgur.com/d4gKgoP.png)
+
+* 3D Slicer uses an MVC (Model-View-Controller) architecture:
+  * Model = MRML Nodes
+  * View = Widgets
+  * Controller = Logic
 
 ![](https://i.imgur.com/xTtiHEs.png)
 
+
 ## 3D Slicer Event System and API
 
+* https://slicer.readthedocs.io/en/latest/developer_guide/mrml_overview.html#mrml-scene
 * Custom events can be created through
   * `vtkCommand::UserEvent + intShift`
 
 ## Miscellaneous Resources
 
+* https://readthedocs.org/projects/slicer/downloads/pdf/latest/ (PDF version of 3D Slicer documentation)
 * https://theaisummer.com/medical-image-coordinates
