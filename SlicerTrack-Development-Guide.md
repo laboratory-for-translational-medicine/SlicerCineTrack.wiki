@@ -20,6 +20,7 @@
 
 ## Programming Hints
 
+* Code formatting: use autopep8 with indent-size=2
 * Enable developer mode in 3D Slicer
   * This will provide the "Module Reload" feature that will allow you to view the effects of your changes easily
   * `Edit > Application Settings > Developer > Enable developer mode`
