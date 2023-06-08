@@ -70,7 +70,7 @@ vtkMRMLLabelMapVolumeNode (0x52c1030)
 
 ![](https://i.imgur.com/d4gKgoP.png)
 
-* 3D Slicer uses an MVC (Model-View-Controller) architecture:
+* 3D Slicer uses an MVC (Model-View-Controller)[architecture](https://www.robarts.ca/computerassistedsurgery/3d_slicer_architecture/index.html):
   * Model = MRML Nodes
   * View = Widgets
   * Controller = Logic
