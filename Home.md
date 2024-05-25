@@ -10,4 +10,3 @@ For more detailed information about 3D Slicer and 3D Slicer extension developmen
 
 # Contribute to this repo:
 Please fork this and make your change, then create a Pull Request to our `dev` branch. We will review, test and merge if no issue.
-Thank you.
